@@ -1,0 +1,249 @@
+:root {
+  --primary: #c59d5f;
+  --dark: #020617;
+  --light: #f8fafc;
+  --muted: #94a3b8;
+}
+
+/* ================= BASE ================= */
+.services-page {
+  background: var(--light);
+  color: #020617;
+  overflow-x: hidden;
+}
+
+body.dark .services-page {
+  background: #020617;
+  color: #e5e7eb;
+}
+
+section {
+  padding: 90px 8%;
+}
+
+/* ================= HERO VIDEO ================= */
+.services-hero {
+  position: relative;
+  height: 90vh;
+  overflow: hidden;
+}
+
+.services-hero iframe {
+  position: absolute;
+  right: 0%;
+  top: 0%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.video-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(2,6,23,0.7),
+    rgba(2,6,23,0.9)
+  );
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 700px;
+  color: white;
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  color: var(--muted);
+}
+
+/* ================= FILTER ================= */
+.service-filter {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.service-filter button {
+  padding: 10px 26px;
+  border-radius: 30px;
+  border: 1px solid var(--primary);
+  background: transparent;
+  color: var(--primary);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.service-filter button.active,
+.service-filter button:hover {
+  background: var(--primary);
+  color: #020617;
+}
+
+/* ================= SERVICES GRID ================= */
+.services-list {
+  padding-top: 40px;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.service-card {
+  background: white;
+  border-radius: 22px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+body.dark .service-card {
+  background: #020617;
+}
+
+.service-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 30px 60px rgba(0,0,0,0.15);
+}
+
+.service-card h3 {
+  font-size: 1.4rem;
+}
+
+.service-card p {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* ================= META ================= */
+.service-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  margin-top: auto;
+}
+
+/* ================= ACTIONS ================= */
+.card-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.card-actions button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 12px;
+  border: 1px solid var(--primary);
+  background: transparent;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card-actions .primary {
+  background: var(--primary);
+  color: #020617;
+}
+
+.card-actions button:hover {
+  opacity: 0.85;
+}
+
+/* ================= TRUST ================= */
+.trust-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 30px;
+  text-align: center;
+  background: linear-gradient(135deg, #020617, #0f172a);
+  color: white;
+}
+
+.trust-section div {
+  font-size: 1.1rem;
+}
+
+/* ================= CTA ================= */
+.services-cta {
+  text-align: center;
+  background: linear-gradient(120deg, var(--primary), gold);
+  color: #020617;
+}
+
+.services-cta h2 {
+  font-size: 2.4rem;
+}
+
+.services-cta button {
+  margin-top: 20px;
+  padding: 14px 42px;
+  border-radius: 40px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ================= MODAL ================= */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modal {
+  background: white;
+  padding: 35px;
+  border-radius: 24px;
+  max-width: 420px;
+  width: 90%;
+}
+
+body.dark .modal {
+  background: #020617;
+}
+
+.modal h2 {
+  margin-bottom: 10px;
+}
+
+.modal button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: var(--primary);
+  cursor: pointer;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2.4rem;
+  }
+
+  section {
+    padding: 70px 6%;
+  }
+}

@@ -1,0 +1,184 @@
+.about-page {
+  padding-top: 40px;
+}
+
+/* Fade-in Animation */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeUp 1s ease forwards;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Owner Section */
+.owner-section {
+  max-width: 1200px;
+  margin: auto;
+  padding: 80px 24px;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.owner-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.owner-image img {
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.owner-content {
+  flex: 1;
+}
+
+.owner-content h1 {
+  font-size: 42px;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+.owner-content h3 {
+  font-size: 20px;
+  color: #2563eb;
+  margin-bottom: 20px;
+}
+
+.owner-content p {
+  font-size: 16px;
+  color: #475569;
+  margin-bottom: 14px;
+  line-height: 1.6;
+}
+
+/* Story Section */
+.story-section {
+  max-width: 900px;
+  margin: auto;
+  padding: 60px 24px;
+  text-align: center;
+}
+
+.story-section h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.story-section p {
+  font-size: 16px;
+  color: #475569;
+  margin-bottom: 14px;
+}
+
+/* Why Choose Us */
+.why-us {
+  background: #f8fafc;
+  padding: 80px 24px;
+  text-align: center;
+}
+
+.why-us h2 {
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+.why-cards {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.why-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 300px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease;
+}
+
+.why-card:hover {
+  transform: translateY(-10px);
+}
+
+.why-card h3 {
+  margin-bottom: 12px;
+  color: #0f172a;
+}
+
+.why-card p {
+  color: #475569;
+  font-size: 14px;
+}
+
+/* Values */
+.values-section {
+  padding: 80px 24px;
+  text-align: center;
+}
+
+.values {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.values div {
+  max-width: 200px;
+}
+
+.values h4 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.values p {
+  font-size: 14px;
+  color: #475569;
+}
+
+/* Team Section */
+.team-section {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: #fff;
+  text-align: center;
+  padding: 80px 24px;
+}
+
+.team-section h2 {
+  font-size: 36px;
+  margin-bottom: 16px;
+}
+
+.team-section p {
+  font-size: 18px;
+  max-width: 700px;
+  margin: auto;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .owner-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .owner-image img {
+    width: 260px;
+    height: 260px;
+  }
+}

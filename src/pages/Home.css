@@ -1,0 +1,379 @@
+/* ================= ROOT THEME ================= */
+:root {
+  --primary: #c59d5f;
+  --dark: #0f172a;
+  --light: #ffffff;
+  --bg-soft: #f8fafc;
+  --text-dark: #1e293b;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  background: var(--bg-soft);
+  color: var(--text-dark);
+  transition: background 0.4s, color 0.4s;
+}
+
+body.dark {
+  background: #020617;
+  color: #e5e7eb;
+}
+
+/* ================= SCROLL PROGRESS ================= */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--primary), gold);
+  z-index: 9999;
+  width: 0%;
+}
+
+/* ================= DARK MODE BUTTON ================= */
+.theme-toggle {
+  position: fixed;
+  top: 20px;
+  right: 10px;
+  padding: 10px 14px;
+  border-radius: 50px;
+  border: none;
+  background: var(--dark);
+  color: white;
+  cursor: pointer;
+  z-index: 1000;
+}
+
+/* ================= HERO SECTION ================= */
+.hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hero iframe {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0,0,0,0.55),
+    rgba(0,0,0,0.75)
+  );
+}
+
+.hero-content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  z-index: 2;
+}
+
+.hero-content h1 {
+  font-size: clamp(2.8rem, 6vw, 4.5rem);
+  letter-spacing: 2px;
+}
+
+.hero-content p {
+  max-width: 600px;
+  font-size: 1.1rem;
+  opacity: 0.9;
+  margin: 20px 0;
+}
+
+.hero-content button {
+  padding: 14px 34px;
+  font-size: 1rem;
+  background: var(--primary);
+  color: black;
+  border-radius: 40px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.hero-content button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 40px rgba(197,157,95,0.4);
+}
+
+/* ================= REVEAL ANIMATION ================= */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+}
+
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ================= SERVICES ================= */
+.services {
+  padding: 100px 8%;
+}
+
+.services h2 {
+  text-align: center;
+  font-size: 2.4rem;
+  margin-bottom: 40px;
+}
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 50px;
+}
+
+.filters button {
+  padding: 10px 22px;
+  border-radius: 30px;
+  border: 1px solid #ddd;
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.filters button.active,
+.filters button:hover {
+  background: var(--primary);
+  color: black;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+}
+
+.service-card {
+  background: var(--light);
+  padding: 30px;
+  border-radius: 16px;
+  text-align: center;
+  transition: transform 0.35s, box-shadow 0.35s;
+}
+
+body.dark .service-card {
+  background: #020617;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 45px rgba(0,0,0,0.15);
+}
+
+.service-card h3 {
+  margin-bottom: 15px;
+}
+
+.service-card button {
+  margin-top: 15px;
+  background: none;
+  border: none;
+  color: var(--primary);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* ================= FAQ ================= */
+.faq {
+  padding: 80px 10%;
+  background: linear-gradient(135deg, #020617, #0f172a);
+  color: white;
+}
+
+.faq h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+details {
+  background: rgba(255,255,255,0.08);
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+
+/* ================= NEWSLETTER ================= */
+.newsletter {
+  padding: 90px 8%;
+  text-align: center;
+}
+
+.newsletter form {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.newsletter input {
+  padding: 14px;
+  border-radius: 30px;
+  border: 1px solid #ccc;
+  width: 260px;
+}
+
+.newsletter button {
+  padding: 14px 30px;
+  border-radius: 30px;
+  border: none;
+  background: var(--primary);
+  cursor: pointer;
+}
+
+/* ================= MODAL ================= */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: grid;
+  place-items: center;
+  z-index: 999;
+}
+
+.modal-box {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  text-align: center;
+}
+
+/* ================= FLOATING CTA ================= */
+.floating {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.floating a,
+.floating button {
+  padding: 14px 22px;
+  border-radius: 40px;
+  background: #25d366;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.floating button {
+  background: var(--primary);
+  color: black;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2.5rem;
+  }
+  .newsletter form {
+    flex-direction: column;
+  }
+}
+
+/* ================= TRUST ================= */
+.trust {
+  padding: 90px 8%;
+  background: linear-gradient(135deg, #020617, #0f172a);
+  color: white;
+  text-align: center;
+}
+
+.trust-grid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 30px;
+}
+
+.trust-grid h3 {
+  font-size: 2.5rem;
+  color: var(--primary);
+}
+
+/* ================= TEAM ================= */
+.team {
+  padding: 100px 8%;
+  text-align: center;
+}
+
+.team-grid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 35px;
+}
+
+.team-card {
+  background: var(--light);
+  border-radius: 20px;
+  padding: 30px;
+  transition: transform 0.35s, box-shadow 0.35s;
+}
+
+body.dark .team-card {
+  background: #020617;
+}
+
+.team-card img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.team-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+}
+
+/* ================= AVAILABILITY ================= */
+.availability {
+  padding: 90px 8%;
+  text-align: center;
+  background: linear-gradient(120deg, var(--primary), gold);
+  color: black;
+}
+
+.availability button {
+  margin-top: 20px;
+  padding: 14px 40px;
+  border-radius: 40px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ================= LOCATION ================= */
+.location {
+  padding: 100px 8%;
+  text-align: center;
+}
+
+.location iframe {
+  margin-top: 30px;
+  width: 100%;
+  height: 380px;
+  border-radius: 20px;
+  border: none;
+}
